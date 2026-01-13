@@ -1,6 +1,6 @@
-torch
-numpy
+torch==2.3.0
+torchtext==0.18.0
+numpy<2.0
 datasets
-torchtext
 tqdm
 matplotlib
